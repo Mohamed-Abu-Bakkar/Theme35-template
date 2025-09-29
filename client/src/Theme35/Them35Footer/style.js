@@ -2,8 +2,8 @@ import styled from "styled-components";
 
 /* Footer */
 export const FooterWrapper = styled.footer`
-  background: #f3f4f6; /* bg-secondary */
-  color: #1f2937; /* text-secondary-foreground */
+  background: #000000; /* pure black */
+  color: #ffffff; /* white text for contrast */
 `;
 
 export const Container = styled.div`
@@ -41,7 +41,7 @@ export const BrandSubtitle = styled.span`
 `;
 
 export const Description = styled.p`
-  color: rgba(31, 41, 55, 0.8);
+  color: rgba(255, 255, 255, 0.8);
   font-family: "Poppins", sans-serif;
   line-height: 1.6;
   margin: 1.5rem 0;
@@ -59,7 +59,7 @@ export const QuickLinks = styled.ul`
   }
 
   a {
-    color: rgba(31, 41, 55, 0.8);
+    color: rgba(255, 255, 255, 0.8);
     text-decoration: none;
     transition: color 0.3s ease;
 
@@ -70,7 +70,7 @@ export const QuickLinks = styled.ul`
 `;
 
 export const Bottom = styled.div`
-  border-top: 1px solid rgba(31, 41, 55, 0.2);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
   padding: 2rem 0;
   display: flex;
   flex-direction: column;
@@ -82,7 +82,7 @@ export const Bottom = styled.div`
   }
 
   small {
-    color: rgba(31, 41, 55, 0.6);
+    color: rgba(255, 255, 255, 0.6);
     font-family: "Poppins", sans-serif;
   }
 `;
@@ -91,7 +91,7 @@ export const BackToTop = styled.button`
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  color: rgba(31, 41, 55, 0.8);
+  color: rgba(255, 255, 255, 0.8);
   font-family: "Poppins", sans-serif;
   font-size: 0.875rem;
   background: none;

@@ -186,7 +186,7 @@ export const SubmitButton = styled(MUIButton)`
 /* === Newsletter === */
 export const NewsletterBox = styled.div`
   margin-top: 4rem;
-  background: linear-gradient(135deg, #ff4d4d, #d60000);
+  background: black;
   border-radius: 1rem;
   padding: 3rem;
   text-align: center;
@@ -237,7 +237,7 @@ export const NewsletterButton = styled(MUIButton)`
     text-transform: none;
     border-radius: 0.75rem;
     padding: 0.75rem 1.5rem;
-    background: #fff;
-    color: #ff4d4d;
+    background: linear-gradient(135deg, #d60000, #000000ff);
+    color: #ffffffff;
   }
 `;
